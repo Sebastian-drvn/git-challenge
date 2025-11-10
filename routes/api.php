@@ -9,3 +9,11 @@ Route::get('/', function (Request $request) {
     ]);
 });
 
+Route::get('/get-ride', function (Request $request) {
+    return response()->json([
+        'ride_id' => uniqid(),
+        'status' => 'available',
+        'message' => 'Ride information retrieved successfully'
+    ]);
+});
+
