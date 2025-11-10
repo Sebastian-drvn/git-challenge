@@ -9,3 +9,11 @@ Route::get('/', function (Request $request) {
     ]);
 });
 
+Route::get('/health', function (Request $request) {
+    return response()->json([
+        'status' => 'healthy',
+        'timestamp' => now()->toIso8601String(),
+        'uptime' => 'operational'
+    ]);
+});
+
